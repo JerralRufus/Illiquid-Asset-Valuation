@@ -1,0 +1,61 @@
+{
+  "dataset": {
+    "n_train": 1600,
+    "n_cal": 700,
+    "n_test": 700,
+    "n_stress": 400
+  },
+  "performance": {
+    "total_runtime_sec": 0.632,
+    "train_and_calibrate_sec": 0.276,
+    "inference_latency_ms_per_instrument": 0.1455,
+    "inference_throughput_instruments_per_sec": 6871.1
+  },
+  "test_metrics_90": {
+    "nominal_coverage": 0.9,
+    "picp": 0.9086,
+    "mpiw": 5.1907,
+    "mae": 1.2085,
+    "rmse": 1.8816,
+    "winkler_score": 6.4068
+  },
+  "test_metrics_95": {
+    "nominal_coverage": 0.95,
+    "picp": 0.94,
+    "mpiw": 6.0766,
+    "mae": 1.2085,
+    "rmse": 1.8816,
+    "winkler_score": 7.3149
+  },
+  "stress_regime_metrics_90": {
+    "nominal_coverage": 0.9,
+    "picp": 0.4875,
+    "mpiw": 6.7105,
+    "mae": 3.3698,
+    "rmse": 4.462,
+    "winkler_score": 26.8013
+  },
+  "liquidity_bucket_breakdown_90": {
+    "Deeply_Illiquid": {
+      "count": 171,
+      "picp_90": 0.9006,
+      "mpiw_90": 9.5617,
+      "mae": 2.1449,
+      "winkler_90": 11.6865
+    },
+    "Liquid": {
+      "count": 202,
+      "picp_90": 0.9059,
+      "mpiw_90": 2.4089,
+      "mae": 0.5794,
+      "winkler_90": 3.2446
+    },
+    "Semi-Liquid": {
+      "count": 327,
+      "picp_90": 0.9144,
+      "mpiw_90": 4.6233,
+      "mae": 1.1075,
+      "winkler_90": 5.5993
+    }
+  }
+}
