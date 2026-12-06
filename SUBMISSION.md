@@ -2,6 +2,7 @@ Submission Header: Problem 2 - Illiquid Asset Valuation & Uncertainty Calibratio
 Candidate Name: Jerral Rufus L
 Institution & Roll Identifier: Vellore Institute of Technology (VIT Chennai) | 23BCE1549
 GitHub Repository Link: https://github.com/JerralRufus/Illiquid-Asset-Valuation.git
+Target Commit Hash: 7ec93d71890920544ea0ff4a55df1ddf5aa13c8c
 
 ## 1. Problem Definition
 Actively traded corporate bonds provide continuous price discovery, whereas illiquid fixed-income instruments suffer from stale trade prints (weeks or months old), wide dealer bid-ask spreads, bespoke covenants, and heteroscedastic observation noise. Pure black-box price regression violates fundamental fixed-income invariants—such as inverse price-yield monotonicity and positive price floors—and fails to quantify valuation uncertainty when market liquidity dries up. The objective is to engineer an inference engine that produces arbitrage-consistent point valuations alongside mathematically calibrated, distribution-free confidence intervals (`90%` and `95%`) whose width adapts dynamically to instrument illiquidity.
